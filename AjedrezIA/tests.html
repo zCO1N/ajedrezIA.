@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JaqueMate AI — Pruebas del sistema</title>
+  <style>
+    body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #e9edf2; color: #1e293b; margin: 0; padding: 16px; }
+    h1 { font-size: 1.2rem; color: #162b44; margin: 0 0 4px; }
+    p.sub { margin: 0 0 12px; color: #475569; font-size: 0.85rem; }
+    .bar { display: flex; gap: 10px; align-items: center; margin-bottom: 10px; }
+    button { cursor: pointer; background: #244d7e; color: #fff; border: 1px solid #1a385c; border-radius: 4px; padding: 6px 14px; font-weight: 600; }
+    button:disabled { opacity: .6; cursor: wait; }
+    a { color: #244d7e; font-size: 0.85rem; }
+    #summary { background: #fff; border: 1px solid #cbd5e1; border-radius: 4px; padding: 10px 12px; margin-bottom: 12px; font-size: 0.88rem; line-height: 1.6; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #cbd5e1; font-size: 0.82rem; }
+    td { padding: 5px 8px; border-bottom: 1px solid #eef2f6; vertical-align: top; }
+    tr.grp td { background: #162b44; color: #fff; font-weight: 700; }
+    .badge { display: inline-block; min-width: 42px; text-align: center; font-weight: 700; font-size: 0.7rem; padding: 1px 6px; border-radius: 3px; }
+    tr.ok .badge { background: #dcfce7; color: #166534; }
+    tr.fail .badge { background: #fee2e2; color: #991b1b; }
+    tr.fail td { background: #fff7f7; }
+    .det { color: #475569; word-break: break-word; }
+    .ms { color: #94a3b8; white-space: nowrap; text-align: right; }
+  </style>
+</head>
+<body>
+  <h1>JaqueMate AI — Pruebas del sistema</h1>
+  <p class="sub">Funcionales (reglas), IA y análisis, personalidad y seguridad. Mide la precisión del clasificador y el tiempo de análisis.</p>
+  <div class="bar">
+    <button id="btn-run">Ejecutar pruebas</button>
+    <a href="index.html">Volver al juego</a>
+  </div>
+  <div id="summary"></div>
+  <table><tbody id="test-results"></tbody></table>
+
+  <script src="js/database.js"></script>
+  <script src="js/chessEngine.js"></script>
+  <script src="js/aiGenetic.js"></script>
+  <script src="js/features.js"></script>
+  <script src="js/tests.js"></script>
+</body>
+</html>
